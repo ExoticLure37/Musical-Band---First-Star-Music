@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Your Brand | Live, Touring, Talent & Label</title>
+<meta name="claude:search" content="Marketing website for a music company offering live events and touring, staffing for DJs and photographers, and a new record label and publishing arm. Sections include services, talent roster, upcoming shows, press and a booking enquiry form. Dark, bold, concert-poster look similar to band and agency sites.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f6f3ee;--surface:#ffffff;--text:#14110f;--muted:#6b645c;--line:#e2dcd2;--accent:#e4402a;--accent-ink:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="dark"]{--bg:#17161c;--surface:#23212b;--text:#f4efe8;--muted:#b0a9bd;--line:#35323f;--accent:#ff6a4d;--accent-ink:#17161c}
+:root[data-theme="sunset"]{--bg:#fff4e8;--surface:#ffffff;--text:#2a1810;--muted:#7a5a48;--line:#f0d9c4;--accent:#ff6b35;--accent-ink:#ffffff}
+:root[data-theme="ocean"]{--bg:#eaf4fb;--surface:#ffffff;--text:#0c2233;--muted:#52708a;--line:#cfe2f0;--accent:#0a7cff;--accent-ink:#ffffff}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1;margin:0}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:'Bebas Neue',Impact,sans-serif;font-size:28px;letter-spacing:.04em}
+.logo b{color:var(--accent);font-weight:400}
+nav a{margin-left:22px;font-size:14px;color:var(--muted)}
+nav a:hover{color:var(--text)}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:13px 26px;border-radius:999px;font-weight:600;border:0;font-size:15px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.hero{padding:90px 0 70px}
+.eyebrow{color:var(--accent);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.hero h1{font-size:clamp(56px,11vw,128px);margin:14px 0 20px}
+.hero p{max-width:560px;color:var(--muted);font-size:18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:60px}
+.stats div{background:var(--surface);padding:22px}
+.stats strong{font-family:'Bebas Neue',Impact,sans-serif;font-size:44px;font-weight:400;display:block;color:var(--accent)}
+.stats span{color:var(--muted);font-size:14px}
+section{padding:70px 0}
+section h2{font-size:clamp(38px,6vw,64px);margin:8px 0 32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px}
+.card h3{font-size:30px;margin-bottom:10px}
+.card p{color:var(--muted);margin:0;font-size:15px}
+.tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin-bottom:14px}
+.tag.soon{color:var(--accent);border-color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:14px;cursor:pointer;color:var(--text)}
+.chip.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.talent{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin-top:24px}
+.tile{aspect-ratio:3/4;border-radius:16px;padding:16px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:linear-gradient(160deg,var(--c1),var(--c2))}
+.tile small{opacity:.85}
+.tile b{font-family:'Bebas Neue',Impact,sans-serif;font-size:26px;font-weight:400}
+.row{display:flex;align-items:center;gap:20px;padding:20px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.date{font-family:'Bebas Neue',Impact,sans-serif;font-size:34px;min-width:90px;color:var(--accent)}
+.row div.i{flex:1;min-width:200px}
+.row small{color:var(--muted)}
+.press{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.press blockquote{margin:0;font-size:17px}
+.press cite{display:block;margin-top:14px;color:var(--muted);font-size:13px;font-style:normal}
+form{display:grid;gap:14px;max-width:560px}
+input,select,textarea{width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit}
+.ok{padding:18px;border-radius:12px;border:1px solid var(--accent);color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.theme-btn{margin-left:18px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit;font-size:13px;cursor:pointer}
+.wm{position:fixed;inset:0;z-index:9999;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='200'%3E%3Ctext x='20' y='110' transform='rotate(-25 170 100)' font-family='Arial,sans-serif' font-size='18' font-weight='600' fill='%23808080' fill-opacity='0.3'%3EAryanMaurya%40freelancer-2026%3C/text%3E%3C/svg%3E");background-repeat:repeat}
+@media(max-width:640px){nav a.h{display:none}.theme-btn{margin-left:10px;padding:8px 10px}.hero{padding:56px 0 40px}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+<script>
+const { useState } = React;
+const html = htm.bind(React.createElement);
+
+/* ====== EDIT THIS BLOCK: all site content lives here ====== */
+const BRAND = { name: "YOUR", accent: "BRAND", email: "hello@yourbrand.com", instagram: "https://instagram.com/yourbrand" };
+const STATS = [["250+","Events delivered"],["120+","Vetted artists & crew"],["15","Cities toured"],["2026","Label launching"]];
+const SERVICES = [
+  { t: "Live & Touring", d: "Concerts, brand activations, weddings and multi-city tours, from booking and production to on-ground management.", s: "Live" },
+  { t: "Talent Staffing", d: "DJs, photographers, videographers, MCs and crew, vetted and ready to book for your venue, brand or event.", s: "Live" },
+  { t: "Record Label", d: "Artist development, releases and distribution for the next wave of sound.", s: "Coming soon" },
+  { t: "Publishing", d: "Rights management, sync licensing and royalty collection for writers and producers.", s: "Coming soon" },
+];
+const TALENT = [
+  { n: "DJ Nova", r: "DJ", c: ["#e4402a","#7a1f4d"] }, { n: "Kabir S.", r: "DJ", c: ["#2b6cff","#1b1f5e"] },
+  { n: "Aarav Lens", r: "Photographer", c: ["#12a37f","#0b3d4a"] }, { n: "Meera Frames", r: "Photographer", c: ["#e8a317","#8a3b12"] },
+  { n: "Rohan Reels", r: "Videographer", c: ["#9b3dff","#2a1065"] }, { n: "Zoya Live", r: "Band", c: ["#ff5a8a","#5c1030"] },
+];
+const EVENTS = [
+  { d: "14 FEB", n: "Valentine Live Night", v: "Lucknow", s: "Tickets open" },
+  { d: "08 MAR", n: "Spring Tour: Delhi", v: "Delhi NCR", s: "Limited spots" },
+  { d: "22 MAR", n: "Rooftop Sessions Vol. 3", v: "Mumbai", s: "Announced" },
+];
+const PRESS = [
+  ["Replace with a real quote from a client, venue or publication about your work.","Publication Name"],
+  ["Replace with a testimonial from an event organiser you have staffed for.","Client Name, Event Co."],
+  ["Replace with a line about the label launch or an artist you represent.","Media Name"],
+];
+/* ========================================================== */
+
+const THEMES = [["light","☀ Light"],["sunset","🌅 Sunset"],["ocean","🌊 Ocean"],["dark","🌙 Dark"]];
+function Header(){
+  const [ti,setTi] = useState(0);
+  const cycle = () => { const n = (ti+1)%THEMES.length; setTi(n); document.documentElement.setAttribute("data-theme", THEMES[n][0]); };
+  return html`<header><div class="wrap nav">
+    <a class="logo" href="#top">${BRAND.name}<b>${BRAND.accent}</b></a>
+    <nav>
+      <a class="h" href="#services">Services</a><a class="h" href="#talent">Talent</a>
+      <a class="h" href="#events">Events</a><a class="h" href="#press">Press</a>
+      <button class="theme-btn" onClick=${cycle} title="Switch theme">${THEMES[(ti+1)%THEMES.length][1]}</button>
+      <a href="#contact" class="btn" style=${{padding:"9px 18px",fontSize:"14px",marginLeft:"22px",color:"var(--accent-ink)"}}>Book us</a>
+    </nav></div></header>`;
+}
+function Hero(){
+  return html`<div class="wrap hero" id="top">
+    <div class="eyebrow">Live · Touring · Talent · Label</div>
+    <h1>We put the right<br/>sound in the room.</h1>
+    <p>An independent music company producing live shows, supplying top DJs and creators, and now building a label and publishing house for the artists of tomorrow.</p>
+    <div class="cta"><a class="btn" href="#contact">Plan your event</a><a class="btn ghost" href="#talent">Meet the talent</a></div>
+    <div class="stats">${STATS.map(([a,b])=>html`<div key=${b}><strong>${a}</strong><span>${b}</span></div>`)}</div>
+  </div>`;
+}
+function Services(){
+  return html`<section id="services"><div class="wrap">
+    <div class="eyebrow">What we do</div><h2>One company, every part of the music business</h2>
+    <div class="grid">${SERVICES.map(x=>html`<div class="card" key=${x.t}>
+      <span class=${"tag"+(x.s!=="Live"?" soon":"")}>${x.s==="Live"?"Available now":x.s}</span>
+      <h3>${x.t}</h3><p>${x.d}</p></div>`)}</div></div></section>`;
+}
+function Talent(){
+  const roles = ["All", ...new Set(TALENT.map(t=>t.r))];
+  const [f,setF] = useState("All");
+  const list = TALENT.filter(t=>f==="All"||t.r===f);
+  return html`<section id="talent"><div class="wrap">
+    <div class="eyebrow">Staffing</div><h2>Book vetted talent</h2>
+    <div class="chips">${roles.map(r=>html`<button key=${r} class=${"chip"+(f===r?" on":"")} onClick=${()=>setF(r)}>${r}</button>`)}</div>
+    <div class="talent">${list.map(t=>html`<div class="tile" key=${t.n} style=${{"--c1":t.c[0],"--c2":t.c[1]}}><small>${t.r}</small><b>${t.n}</b></div>`)}</div>
+  </div></section>`;
+}
+function Events(){
+  return html`<section id="events"><div class="wrap">
+    <div class="eyebrow">On stage</div><h2>Upcoming shows</h2>
+    ${EVENTS.map(e=>html`<div class="row" key=${e.n}>
+      <div class="date">${e.d}</div>
+      <div class="i"><strong>${e.n}</strong><br/><small>${e.v}</small></div>
+      <a class="btn ghost" href="#contact">${e.s}</a></div>`)}
+  </div></section>`;
+}
+function Press(){
+  return html`<section id="press"><div class="wrap">
+    <div class="eyebrow">Trusted by</div><h2>In the press</h2>
+    <div class="press">${PRESS.map(([q,c])=>html`<div class="card" key=${c}><blockquote>“${q}”</blockquote><cite>${c}</cite></div>`)}</div>
+  </div></section>`;
+}
+function Contact(){
+  const [v,setV] = useState({name:"",email:"",type:"Live & Touring",msg:""});
+  const [sent,setSent] = useState(false);
+  const set = k => e => setV({...v,[k]:e.target.value});
+  const submit = e => {
+    e.preventDefault();
+    // Hook up your backend here (Formspree, EmailJS, your API...). For now it opens an email draft.
+    const body = encodeURIComponent(`${v.msg}\n\n${v.name} (${v.email})`);
+    window.location.href = `mailto:${BRAND.email}?subject=${encodeURIComponent("Enquiry: "+v.type)}&body=${body}`;
+    setSent(true);
+  };
+  return html`<section id="contact"><div class="wrap">
+    <div class="eyebrow">Get in touch</div><h2>Let’s make it happen</h2>
+    ${sent ? html`<div class="ok">Thanks ${v.name}! Your email app should have opened. We reply within 24 hours.</div>` : html`
+    <form onSubmit=${submit}>
+      <input required placeholder="Your name" value=${v.name} onChange=${set("name")}/>
+      <input required type="email" placeholder="Email" value=${v.email} onChange=${set("email")}/>
+      <select value=${v.type} onChange=${set("type")}>
+        ${["Live & Touring","Book a DJ","Book a photographer / crew","Label & Publishing","Something else"].map(o=>html`<option key=${o}>${o}</option>`)}
+      </select>
+      <textarea required rows="5" placeholder="Tell us about your event, date and city" value=${v.msg} onChange=${set("msg")}></textarea>
+      <button class="btn" type="submit">Send enquiry</button>
+    </form>`}
+  </div></section>`;
+}
+function Footer(){
+  return html`<footer><div class="wrap"><span>© 2026 ${BRAND.name}${BRAND.accent}. All rights reserved.</span>
+    <span><a href=${BRAND.instagram}>Instagram</a> · <a href=${"mailto:"+BRAND.email}>${BRAND.email}</a></span></div></footer>`;
+}
+function App(){
+  return html`<${React.Fragment}><${Header}/><${Hero}/><${Services}/><${Talent}/><${Events}/><${Press}/><${Contact}/><${Footer}/><div class="wm" aria-hidden="true"></div><//>`;
+}
+ReactDOM.createRoot(document.getElementById("root")).render(html`<${App}/>`);
+</script>
+</body>
+</html>
